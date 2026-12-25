@@ -53,7 +53,7 @@ things that interest me...
 
 `computer vision` · `deep learning` · `multimodal AI`
 
-`3D vision` · `video understanding` · `scientific visualization`
+`3D vision` · `video understanding` ·
 
 `research` · `creative computing`
 
